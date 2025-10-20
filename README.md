@@ -40,7 +40,7 @@ Initial steps in the analysis include:
 - Converting data types
 
 ### Data Visualization
-We use various libraries such as **Matplotlib** and **Seaborn** for visualizing the dataset.
+Used various libraries such as **Matplotlib** and **Seaborn** for visualizing the dataset.
 
 
 ## Key Insights
@@ -53,9 +53,6 @@ The EDA revealed various important aspects of IPL matches, such as:
 - **Winning strategies**: Factors influencing a team’s win, like toss decision and home ground advantage.
 - **Player performance**: Identifying top performers by runs, wickets, and other critical metrics.
 - **Venue analysis**: Key grounds where teams tend to perform better.
-
-## Contributing
-Contributions are welcome! Feel free to open an issue or submit a pull request for any feature suggestions, issues, or data improvements.
 
 ---
 
